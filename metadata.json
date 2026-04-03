@@ -1,0 +1,8 @@
+{
+  "name": "Tag Filter",
+  "author": "markdevel",
+  "description": "Store only articles with specific tags from RSS feeds.",
+  "version": "1.0",
+  "entrypoint": "TagFilter",
+  "type": "user"
+}
